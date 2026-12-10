@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coordinadormontajes.github.io/coordinadormontajes-website/sitemap.xml
